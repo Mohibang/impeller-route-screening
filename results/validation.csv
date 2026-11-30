@@ -1,0 +1,5 @@
+check,model,literature,comment
+PBF-LB process GHG per kg deposited (EU 2023 grid),17.6-32.2 kg CO2e/kg,15.2 +/- 1.2 kg CO2/kg measured (Monti et al. 2025),Model is higher: conservative towards printing.
+"Powder GHG, virgin feedstock",19.7-31.8 kg CO2e/kg,"31.5 +/- 1.8 kg CO2/kg (Monti et al. 2025, Al-Cu-Ti-Cr-Fe alloy)","Same order; their alloy carries Cu, Ti and Cr."
+"Powder GHG, recycled feedstock",5.1-17.2 kg CO2e/kg,15.5 +/- 1.0 kg CO2/kg (Monti et al. 2025),Within range.
+Efficiency lost by as-built surface (central),3.6 points,~4 points at Rz 0.5 um vs smooth (Karaefe et al. 2025); ~4% from Ra 1 to 10 um (Ruecker),Consistent.

@@ -1,0 +1,113 @@
+output,factor,S1,S1_ci95,ST,ST_ci95
+"GHG, as-built minus milled",part_mass,1.1344682108294081e-07,5.8720836131521625e-05,8.633448252230448e-07,5.754126157448021e-08
+"GHG, as-built minus milled",buy_to_fly,7.270829342980233e-05,0.00011108861348467473,3.135719040501692e-06,1.574765565406668e-07
+"GHG, as-built minus milled",recycled_content,-2.52996390008959e-06,5.5929605596989405e-05,9.294001653501234e-07,5.5205346744129755e-08
+"GHG, as-built minus milled",ef_al_primary,-5.083263762523319e-06,9.298775629823124e-05,1.930298678035192e-06,1.0105201320216296e-07
+"GHG, as-built minus milled",ced_al_primary,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",sec_machining,-1.3891943554402003e-07,2.1898779521587764e-06,1.138479586391608e-09,5.986554750249522e-11
+"GHG, as-built minus milled",ef_atomization,-1.3404664447175448e-05,3.3744111820421724e-05,2.575101878414443e-07,1.1447322352403497e-08
+"GHG, as-built minus milled",sec_pbf,-7.4863590108439084e-06,3.0763923031074225e-05,2.6760756621492763e-07,1.2144277934206946e-08
+"GHG, as-built minus milled",allowance_fraction,-1.2472143475034842e-06,1.0012422592868395e-05,2.5583416461358172e-08,1.1813986884764595e-09
+"GHG, as-built minus milled",ra_milled,0.1222805030419537,0.02641395844637566,0.15241945624385456,0.007772025093953958
+"GHG, as-built minus milled",ra_as_built,0.0707708526661176,0.01894166770841997,0.09271295915301857,0.004587936876427952
+"GHG, as-built minus milled",ra_polished,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",k_roughness,0.2476914640111732,0.035371505170509895,0.33392848997393837,0.015410518663656683
+"GHG, as-built minus milled",eta0,0.002426049443757633,0.005237116637520095,0.007013589502561012,0.0003380132355001204
+"GHG, as-built minus milled",p_el,0.2604990606688144,0.03722040169630797,0.33561778043092494,0.014430819266500269
+"GHG, as-built minus milled",hours_per_year,0.14150274118573092,0.0259871894020724,0.2054863020610229,0.009324669090789911
+"GHG, as-built minus milled",lifetime,0.005155563992825101,0.0042576572470291365,0.00422686020715542,0.00020559898181313587
+"GHG, as-built minus milled",price_al_bar,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",rate_cnc,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",t_mill,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",price_powder,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",rate_pbf,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",build_rate,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",pbf_time_overhead,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",t_finish_am,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",cost_polish,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",e_polish,0.0,0.0,0.0,0.0
+"GHG, as-built minus milled",discount_rate,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",part_mass,4.175466063373509e-06,4.7771040965595635e-05,2.4534057546484363e-06,1.6729544149172034e-07
+"GHG, polished minus milled",buy_to_fly,-3.0499370657625504e-05,8.441824107989936e-05,8.806395137987917e-06,4.5535573038418216e-07
+"GHG, polished minus milled",recycled_content,-4.124649068503423e-06,4.517874362925256e-05,2.476649406402583e-06,1.4062836736039136e-07
+"GHG, polished minus milled",ef_al_primary,2.637632748324356e-05,6.839922637054661e-05,5.214135958920669e-06,2.82646317553792e-07
+"GHG, polished minus milled",ced_al_primary,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",sec_machining,2.4397031837225734e-07,1.5760524709513643e-06,3.139914191839114e-09,1.6935354739836277e-10
+"GHG, polished minus milled",ef_atomization,2.2113888483930156e-05,2.7298495590243582e-05,6.992982370555732e-07,3.394880616523375e-08
+"GHG, polished minus milled",sec_pbf,6.529392759167403e-06,2.6525817727513264e-05,7.314675151868394e-07,3.451102462630262e-08
+"GHG, polished minus milled",allowance_fraction,3.7605421049544076e-06,8.481978685076849e-06,7.177747818503835e-08,3.617555491365137e-09
+"GHG, polished minus milled",ra_milled,0.24408235307594023,0.017681803008500276,0.3027834550681608,0.014657008723123059
+"GHG, polished minus milled",ra_as_built,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",ra_polished,0.559539516645574,0.030265259477940162,0.6911183899661514,0.02965814174538043
+"GHG, polished minus milled",k_roughness,0.007615127807301718,0.008953300731700555,0.07936238693472812,0.004442220989137172
+"GHG, polished minus milled",eta0,4.097061694246378e-06,0.0011892668803593581,0.0015327741215048413,0.00010566395917890729
+"GHG, polished minus milled",p_el,-0.006916128371718156,0.009212657994712015,0.09085062024516469,0.0059634786210061245
+"GHG, polished minus milled",hours_per_year,0.003347946951626853,0.007035896752840149,0.05100023106818831,0.003321436946951855
+"GHG, polished minus milled",lifetime,0.00018982482323267203,0.0010680912617225709,0.0010911938274787189,8.00671510984758e-05
+"GHG, polished minus milled",price_al_bar,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",rate_cnc,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",t_mill,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",price_powder,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",rate_pbf,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",build_rate,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",pbf_time_overhead,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",t_finish_am,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",cost_polish,0.0,0.0,0.0,0.0
+"GHG, polished minus milled",e_polish,1.6426811363946978e-06,4.0794903757409234e-06,1.6944882429443646e-08,7.046936313361777e-10
+"GHG, polished minus milled",discount_rate,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",part_mass,0.0013486338764203477,0.0016106793682012061,0.0022307843490406245,0.00011455826187668608
+"Cost, polished minus milled",buy_to_fly,-1.5884494777702552e-05,2.5469345658868224e-05,5.690648141461489e-07,2.9413920245006565e-08
+"Cost, polished minus milled",recycled_content,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",ef_al_primary,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",ced_al_primary,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",sec_machining,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",ef_atomization,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",sec_pbf,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",allowance_fraction,-1.5757654450589084e-05,0.00010791510937065881,1.2470223707807498e-05,7.614374981875578e-07
+"Cost, polished minus milled",ra_milled,0.2163667427176422,0.017935832862165338,0.28483558397133774,0.014487048079995105
+"Cost, polished minus milled",ra_as_built,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",ra_polished,0.522844389840662,0.029148883121743078,0.6546910994573384,0.03297145136323966
+"Cost, polished minus milled",k_roughness,-0.0009399499216629748,0.009424230189116175,0.07723701917808298,0.0052542193541561845
+"Cost, polished minus milled",eta0,-0.0005632961025679858,0.0011928007301431883,0.001387998444074444,9.148719509013492e-05
+"Cost, polished minus milled",p_el,0.0076879550360361764,0.009533150484194347,0.08648963514930182,0.005617791861232371
+"Cost, polished minus milled",hours_per_year,-0.0002343580924832661,0.0069862625960074465,0.05328534030448388,0.0031952975355993038
+"Cost, polished minus milled",lifetime,-0.00034838524902812266,0.002313887136362716,0.00452993039128487,0.00033408066409028157
+"Cost, polished minus milled",price_al_bar,-1.318751061740736e-05,1.818185352494085e-05,3.1379715207807067e-07,1.6673075353276333e-08
+"Cost, polished minus milled",rate_cnc,0.008780704069584994,0.0033408857381849203,0.009547982151292001,0.00045530066174124097
+"Cost, polished minus milled",t_mill,0.024862122713021028,0.005497380013587241,0.025819867595667186,0.0011522072420308092
+"Cost, polished minus milled",price_powder,-1.702141986127022e-05,6.34520338774364e-05,3.817198593268087e-06,1.924184428360372e-07
+"Cost, polished minus milled",rate_pbf,2.6836764124363776e-06,0.0005328059537070143,0.00029012643065913426,1.7359063520084725e-05
+"Cost, polished minus milled",build_rate,0.0017969165675961517,0.0011790183306083124,0.0014363942445660422,7.573357784484718e-05
+"Cost, polished minus milled",pbf_time_overhead,0.00027518255001420216,0.0004655185312735365,0.00023144086198230565,1.371381036398922e-05
+"Cost, polished minus milled",t_finish_am,0.0010653689261436836,0.001467872952006062,0.0018755571939111934,8.352494833688032e-05
+"Cost, polished minus milled",cost_polish,0.00180952955605562,0.001130945961819925,0.0013988391688319567,6.017933901950211e-05
+"Cost, polished minus milled",e_polish,0.0,0.0,0.0,0.0
+"Cost, polished minus milled",discount_rate,-0.0028403127019510283,0.004725353892474312,0.020085806256516785,0.0013562405748885247
+"GHG manufacturing, as-built minus milled",part_mass,0.008750090160777864,0.011686992517401554,0.13389991900256853,0.007833450890251916
+"GHG manufacturing, as-built minus milled",buy_to_fly,0.3857028220606374,0.019752540826525253,0.5074823387365223,0.0247638119484867
+"GHG manufacturing, as-built minus milled",recycled_content,0.1073324440928877,0.011659505063853192,0.153836407914297,0.007408637207817902
+"GHG manufacturing, as-built minus milled",ef_al_primary,0.218699053998467,0.016261316172159257,0.30081521702989517,0.013405846699190156
+"GHG manufacturing, as-built minus milled",ced_al_primary,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",sec_machining,5.638947430197131e-05,0.0004231946335282894,0.00018211141201798708,8.786705479689681e-06
+"GHG manufacturing, as-built minus milled",ef_atomization,0.03632800168678658,0.006529186364930952,0.042197147834927506,0.0018635051239525137
+"GHG manufacturing, as-built minus milled",sec_pbf,0.03354970058415936,0.005661341521428818,0.0429412138967509,0.0018514878939773149
+"GHG manufacturing, as-built minus milled",allowance_fraction,0.005263305697498285,0.001995854400087927,0.004388813362282059,0.00019418012851688955
+"GHG manufacturing, as-built minus milled",ra_milled,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",ra_as_built,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",ra_polished,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",k_roughness,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",eta0,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",p_el,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",hours_per_year,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",lifetime,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",price_al_bar,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",rate_cnc,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",t_mill,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",price_powder,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",rate_pbf,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",build_rate,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",pbf_time_overhead,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",t_finish_am,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",cost_polish,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",e_polish,0.0,0.0,0.0,0.0
+"GHG manufacturing, as-built minus milled",discount_rate,0.0,0.0,0.0,0.0
