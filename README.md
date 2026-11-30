@@ -29,7 +29,7 @@ On primary energy, printing uses more in 84% of runs, mostly electricity for the
 
 - Climate: the two routes tie when the printed wheel loses about 0.0001 efficiency points (−0.009 to +0.013).
 - Cost: printing is cheaper to make in 88% of runs, so it can afford to lose about 0.3 points (−0.09 to +1.1) before the bigger electricity bill wipes out the saving.
-- What this means: climate and money point to the same target, but money is tens of times more forgiving.
+- What this means: climate and money point to the same target, but money is far more forgiving. Even at the top of each range, climate allows about 0.01 points and cost about 1 point, so roughly a hundred times more.
 
 **Polishing turns the question into a surface-finish target.** Polished wheels beat milled ones in:
 
