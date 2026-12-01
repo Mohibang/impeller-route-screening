@@ -6,7 +6,7 @@ KG_PER_GT = 1e12
 
 
 def per_capita_budget(p, target="1p5"):
-    """Remaining CO2 budget per person from 2020, kg CO2 (equal shares)."""
+    """Remaining CO2 budget per person from the start of 2025, kg CO2 (equal shares)."""
     rcb = p["rcb_1p5"] if target == "1p5" else p["rcb_2p0"]
     return rcb * KG_PER_GT / p["population"]
 

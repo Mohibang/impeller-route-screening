@@ -114,7 +114,7 @@ where dM is the difference in manufacturing impact and *u* is the impact of one 
 - **Scenarios:** three grid pathways × two recycling methods.
 - **Roughness target:** the polished Ra is fixed at each of 61 values between 0.1 and 10 µm and the probability that polishing beats milling is computed at each.
 - **Context:**
-  - A carbon budget yardstick: the IPCC AR6 remaining budget from 2020 (500 Gt CO2 for 1.5 °C at 50%; 1,150 Gt for 2 °C at 67%) shared equally among 8.2 billion people, about 61 t CO2 each for 1.5 °C.
+  - A carbon budget yardstick: the remaining budget from the start of 2025 in the Indicators of Global Climate Change 2024 update (Forster et al. 2025, Table 8: 130 Gt CO2 for 1.5 °C at 50%; 870 Gt for 2 °C at 67%), shared equally among 8.2 billion people. That is about 16 t CO2 each for 1.5 °C. The IPCC AR6 budget from 2020 (500 Gt) is not used: most of it had been emitted by the time the heat pump is installed.
   - A fleet scale-up to one year of European heat pump sales (2.31 million units in 2024, EHPA), assuming 1%, 10% or 50% use this type of compressor.
 
 ## 9. Validation
@@ -146,6 +146,7 @@ The printing estimate is higher than the measurement, so if anything the model i
 - European Commission (2023). Delegated Regulation (EU) 2023/807 revising the primary energy factor for electricity. https://eur-lex.europa.eu/eli/reg_del/2023/807/oj/eng
 - European Environment Agency. Greenhouse gas emission intensity of electricity generation. https://www.eea.europa.eu/ds_resolveuid/IND-353-en
 - Eurostat (2025). Household electricity prices in the EU stable in 2024. https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250506-2
+- Forster, P.M. et al. (2025). Indicators of Global Climate Change 2024: annual update of key indicators of the state of the climate system and human influence. *Earth System Science Data* 17, 2641–2680 (remaining carbon budgets, Table 8). https://doi.org/10.5194/essd-17-2641-2025
 - International Aluminium Institute. Aluminium carbon footprint FAQs and recycling factsheet. https://international-aluminium.org/landing/aluminium-carbon-footprint-faqs/
 - IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Summary for Policymakers (remaining carbon budgets, footnote 10). https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/
 - Karaefe, R.E., Teichel, S., Çokşen, A. (2025). Design of a small-scale, high-rotational-speed centrifugal compressor operating with R-290. *International Journal of Turbomachinery, Propulsion and Power* 10(4), 52. https://www.mdpi.com/2504-186X/10/4/52

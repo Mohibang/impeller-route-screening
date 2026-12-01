@@ -148,7 +148,7 @@ def budget_fleet(res, s, per_capita, fleet, path):
         patch.set_facecolor(COLOUR[r])
         patch.set_alpha(0.7)
     axes[0].set_xticks([1, 2, 3], [LABEL[r] for r in ROUTES], rotation=15)
-    axes[0].set_ylabel("% of one person's remaining 1.5 C budget")
+    axes[0].set_ylabel("% of one person's 1.5 C budget (from 2025)")
     axes[0].set_title("Wheel manufacturing plus compressor electricity")
 
     shares = sorted(fleet["fleet share"].unique())

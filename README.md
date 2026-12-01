@@ -46,8 +46,8 @@ The probability passes 50% when polishing reaches about 1.25 µm Ra, which is si
 
 **In context:**
 
-- The whole life cycle (wheel plus compressor electricity) is about 15% of one person's remaining 1.5 °C carbon budget (7 to 28%).
-- If 10% of one year of European heat pump sales used as-built printed wheels instead of milled ones, the extra emissions over their life would be about 100 kt CO2e (37 to 250). That equals the remaining 1.5 °C budget of roughly 1,700 people.
+- The whole life cycle (wheel plus compressor electricity) is about 60% of one person's share of the 1.5 °C carbon budget left at the start of 2025 (28 to 108%). In about 9% of runs (12% with the as-built printed wheel), one heat pump alone uses more than a whole share. The budget is 130 Gt CO2 from Forster et al. (2025), split equally among 8.2 billion people.
+- If 10% of one year of European heat pump sales used as-built printed wheels instead of milled ones, the extra emissions over their life would be about 100 kt CO2e (37 to 250). That equals the 1.5 °C budget shares of roughly 6,500 people.
 
 ![Making one wheel](results/fig1_manufacturing.png)
 

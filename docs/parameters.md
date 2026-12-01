@@ -107,8 +107,8 @@ Generated from `data/parameters.csv` by `scripts/make_parameter_table.py`. Edit 
 
 | Name | Value | Unit | Source | Note |
 |---|---|---|---|---|
-| `rcb_1p5` | 500 | Gt CO2 | IPCC AR6 WGIII SPM | Remaining carbon budget from 2020 for 1.5 C at 50% probability. |
-| `rcb_2p0` | 1150 | Gt CO2 | IPCC AR6 WGIII SPM | Remaining carbon budget from 2020 for 2 C at 67% probability. |
+| `rcb_1p5` | 130 | Gt CO2 | Forster et al. 2025 (IGCC 2024) | Remaining carbon budget from the start of 2025 for 1.5 C at 50% probability (Table 8). The IPCC AR6 value was 500 Gt from 2020. |
+| `rcb_2p0` | 870 | Gt CO2 | Forster et al. 2025 (IGCC 2024) | Remaining carbon budget from the start of 2025 for 2 C at 67% probability (Table 8). The IPCC AR6 value was 1150 Gt from 2020. |
 | `population` | 8.2e9 | persons | UN World Population Prospects 2024 | World population, mid-2024. |
 
 ## Fleet
